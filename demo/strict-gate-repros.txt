@@ -1,0 +1,17 @@
+GameQA Bridge 0.1.1 independent reviewer exact repros via CLI (synthetic)
+
+NUnit suite-level teardown: exit=2, no output, PASS (fail closed)
+gameqa: unity (repro.xml): <test-suite> (unnamed): failed NUnit aggregate without a failed test-case (suite/run-level failure)
+
+JUnit aggregate omitted failure: exit=2, no output, PASS (fail closed)
+gameqa: junit (repro.xml): <testsuite> Suite: aggregate tests=2 conflicts with 1 explicit test cases
+
+NUnit contradictory passed leaf: exit=2, no output, PASS (fail closed)
+gameqa: unity (repro.xml): <test-case> Suite.Test: contradictory NUnit Passed result with failure marker
+
+JUnit unaccounted nested result: exit=2, no output, PASS (fail closed)
+gameqa: junit (repro.xml): <testsuite> Suite: unsupported JUnit child <wrapper>; result evidence cannot be ignored
+
+Valid case, exit=0 PASS
+Gate PASS | 4 tests | 3 passed, 0 failed, 0 errors, 1 skipped
+

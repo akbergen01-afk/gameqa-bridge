@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Synthetic test data: no actual project or game. -->
+<test-run result="Failed" testcasecount="5" total="5" passed="3" failed="1" skipped="1" inconclusive="0"><test-suite type="Assembly" name="Demo" result="Failed" site="Child" total="5" passed="3" failed="1" skipped="1" inconclusive="0"><test-suite type="TestFixture" name="Game" result="Failed" site="Child" total="5" passed="3" failed="1" skipped="1" inconclusive="0"><failure><message>Synthetic aggregate child failure</message></failure>
+<test-case fullname="Demo.Combat.Damage" result="Passed" duration="0.042"/>
+<test-case fullname="Demo.Combat.WaveReset" result="Passed" duration="0.012"/>
+<test-case fullname="Demo.Save.Load" result="Failed" duration="0.159"><failure><message>Synthetic: slot did not restore</message></failure></test-case>
+<test-case fullname="Demo.UI.Settings" result="Passed" duration="0.025"/>
+<test-case fullname="Demo.Graphics.Mobile" result="Skipped"><reason><message>Synthetic: device absent</message></reason></test-case>
+</test-suite></test-suite></test-run>

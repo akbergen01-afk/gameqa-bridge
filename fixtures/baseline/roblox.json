@@ -1,0 +1,6 @@
+{"schema":"gameqa.roblox.v1","tests":[
+  {"id":"checkpoint/initial","status":"passed","duration_s":0.13},
+  {"id":"checkpoint/respawn","status":"passed","duration_s":0.26},
+  {"id":"race/two_clients","status":"skipped","message":"Synthetic: not run"},
+  {"id":"map/finish","status":"passed","duration_s":0.92}
+]}

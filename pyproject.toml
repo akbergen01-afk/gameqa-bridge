@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "gameqa-bridge"
+version = "0.1.1"
+description = "Offline cross-engine game test report normalization and release regression gate"
+requires-python = ">=3.10"
+dependencies = []
+[project.scripts]
+gameqa = "gameqa.__main__:main"
+[tool.setuptools]
+packages = ["gameqa"]

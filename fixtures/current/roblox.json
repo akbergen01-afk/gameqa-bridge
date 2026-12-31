@@ -1,0 +1,7 @@
+{"schema":"gameqa.roblox.v1","tests":[
+  {"id":"checkpoint/initial","status":"passed","duration_s":0.14},
+  {"id":"checkpoint/respawn","status":"passed","duration_s":0.25},
+  {"id":"race/two_clients","status":"error","message":"Synthetic: second client failed setup"},
+  {"id":"map/finish","status":"passed","duration_s":0.87},
+  {"id":"mobile/hud","status":"passed","duration_s":0.11}
+]}

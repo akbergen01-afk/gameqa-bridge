@@ -1,0 +1,4 @@
+Gate FAIL | 13 tests | 8 passed, 2 failed, 1 errors, 2 skipped
+Baseline: 3 regressions, 1 new failures, 1 missing, 2 improved
+Reports: demo/report.html / demo/report.json
+exit=1

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Synthetic generic JUnit exchange data, not a verified Godot native export. -->
+<testsuites tests="3" failures="1" errors="0" skipped="0"><testsuite name="Parkour" tests="3" failures="1" errors="0" skipped="0">
+<testcase classname="movement" name="landing" time="0.01"/>
+<testcase classname="movement" name="touch_jump" time="0.03"/>
+<testcase classname="inventory" name="pickup" time="0.04"><failure message="Synthetic: wrong count"/></testcase>
+</testsuite></testsuites>

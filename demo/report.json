@@ -1,0 +1,285 @@
+{
+  "schema": "gameqa.report.v1",
+  "current_counts": {
+    "total": 13,
+    "error": 1,
+    "failed": 2,
+    "passed": 8,
+    "skipped": 2
+  },
+  "baseline_counts": {
+    "total": 12,
+    "error": 0,
+    "failed": 2,
+    "passed": 8,
+    "skipped": 2
+  },
+  "change_counts": {
+    "new_failure": 1,
+    "regression": 3,
+    "missing": 1,
+    "improved": 2,
+    "added": 1,
+    "unchanged": 6,
+    "changed": 0,
+    "not_compared": 0
+  },
+  "gate": {
+    "passed": false,
+    "reasons": [
+      "current_failures",
+      "missing_tests",
+      "regressions"
+    ]
+  },
+  "tests": [
+    {
+      "engine": "godot",
+      "test_id": "inventory::pickup",
+      "change": "improved",
+      "baseline": {
+        "engine": "godot",
+        "test_id": "inventory::pickup",
+        "status": "failed",
+        "duration_s": 0.04,
+        "message": "Synthetic: wrong count"
+      },
+      "current": {
+        "engine": "godot",
+        "test_id": "inventory::pickup",
+        "status": "passed",
+        "duration_s": 0.03,
+        "message": ""
+      }
+    },
+    {
+      "engine": "godot",
+      "test_id": "movement::landing",
+      "change": "unchanged",
+      "baseline": {
+        "engine": "godot",
+        "test_id": "movement::landing",
+        "status": "passed",
+        "duration_s": 0.01,
+        "message": ""
+      },
+      "current": {
+        "engine": "godot",
+        "test_id": "movement::landing",
+        "status": "passed",
+        "duration_s": 0.02,
+        "message": ""
+      }
+    },
+    {
+      "engine": "godot",
+      "test_id": "movement::touch_jump",
+      "change": "regression",
+      "baseline": {
+        "engine": "godot",
+        "test_id": "movement::touch_jump",
+        "status": "passed",
+        "duration_s": 0.03,
+        "message": ""
+      },
+      "current": {
+        "engine": "godot",
+        "test_id": "movement::touch_jump",
+        "status": "skipped",
+        "duration_s": null,
+        "message": "Synthetic: platform runner unavailable"
+      }
+    },
+    {
+      "engine": "roblox",
+      "test_id": "checkpoint/initial",
+      "change": "unchanged",
+      "baseline": {
+        "engine": "roblox",
+        "test_id": "checkpoint/initial",
+        "status": "passed",
+        "duration_s": 0.13,
+        "message": ""
+      },
+      "current": {
+        "engine": "roblox",
+        "test_id": "checkpoint/initial",
+        "status": "passed",
+        "duration_s": 0.14,
+        "message": ""
+      }
+    },
+    {
+      "engine": "roblox",
+      "test_id": "checkpoint/respawn",
+      "change": "unchanged",
+      "baseline": {
+        "engine": "roblox",
+        "test_id": "checkpoint/respawn",
+        "status": "passed",
+        "duration_s": 0.26,
+        "message": ""
+      },
+      "current": {
+        "engine": "roblox",
+        "test_id": "checkpoint/respawn",
+        "status": "passed",
+        "duration_s": 0.25,
+        "message": ""
+      }
+    },
+    {
+      "engine": "roblox",
+      "test_id": "map/finish",
+      "change": "unchanged",
+      "baseline": {
+        "engine": "roblox",
+        "test_id": "map/finish",
+        "status": "passed",
+        "duration_s": 0.92,
+        "message": ""
+      },
+      "current": {
+        "engine": "roblox",
+        "test_id": "map/finish",
+        "status": "passed",
+        "duration_s": 0.87,
+        "message": ""
+      }
+    },
+    {
+      "engine": "roblox",
+      "test_id": "mobile/hud",
+      "change": "added",
+      "baseline": null,
+      "current": {
+        "engine": "roblox",
+        "test_id": "mobile/hud",
+        "status": "passed",
+        "duration_s": 0.11,
+        "message": ""
+      }
+    },
+    {
+      "engine": "roblox",
+      "test_id": "race/two_clients",
+      "change": "regression",
+      "baseline": {
+        "engine": "roblox",
+        "test_id": "race/two_clients",
+        "status": "skipped",
+        "duration_s": null,
+        "message": "Synthetic: not run"
+      },
+      "current": {
+        "engine": "roblox",
+        "test_id": "race/two_clients",
+        "status": "error",
+        "duration_s": null,
+        "message": "Synthetic: second client failed setup"
+      }
+    },
+    {
+      "engine": "unity",
+      "test_id": "Demo.Combat.Damage",
+      "change": "unchanged",
+      "baseline": {
+        "engine": "unity",
+        "test_id": "Demo.Combat.Damage",
+        "status": "passed",
+        "duration_s": 0.042,
+        "message": ""
+      },
+      "current": {
+        "engine": "unity",
+        "test_id": "Demo.Combat.Damage",
+        "status": "passed",
+        "duration_s": 0.045,
+        "message": ""
+      }
+    },
+    {
+      "engine": "unity",
+      "test_id": "Demo.Combat.WaveReset",
+      "change": "regression",
+      "baseline": {
+        "engine": "unity",
+        "test_id": "Demo.Combat.WaveReset",
+        "status": "passed",
+        "duration_s": 0.012,
+        "message": ""
+      },
+      "current": {
+        "engine": "unity",
+        "test_id": "Demo.Combat.WaveReset",
+        "status": "failed",
+        "duration_s": 0.013,
+        "message": "Synthetic: wave did not restart"
+      }
+    },
+    {
+      "engine": "unity",
+      "test_id": "Demo.Economy.Refund",
+      "change": "new_failure",
+      "baseline": null,
+      "current": {
+        "engine": "unity",
+        "test_id": "Demo.Economy.Refund",
+        "status": "failed",
+        "duration_s": 0.019,
+        "message": "Synthetic: expected 5 coins, got 4"
+      }
+    },
+    {
+      "engine": "unity",
+      "test_id": "Demo.Graphics.Mobile",
+      "change": "unchanged",
+      "baseline": {
+        "engine": "unity",
+        "test_id": "Demo.Graphics.Mobile",
+        "status": "skipped",
+        "duration_s": null,
+        "message": "Synthetic: device absent"
+      },
+      "current": {
+        "engine": "unity",
+        "test_id": "Demo.Graphics.Mobile",
+        "status": "skipped",
+        "duration_s": null,
+        "message": "Synthetic: device absent"
+      }
+    },
+    {
+      "engine": "unity",
+      "test_id": "Demo.Save.Load",
+      "change": "improved",
+      "baseline": {
+        "engine": "unity",
+        "test_id": "Demo.Save.Load",
+        "status": "failed",
+        "duration_s": 0.159,
+        "message": "Synthetic: slot did not restore"
+      },
+      "current": {
+        "engine": "unity",
+        "test_id": "Demo.Save.Load",
+        "status": "passed",
+        "duration_s": 0.126,
+        "message": ""
+      }
+    },
+    {
+      "engine": "unity",
+      "test_id": "Demo.UI.Settings",
+      "change": "missing",
+      "baseline": {
+        "engine": "unity",
+        "test_id": "Demo.UI.Settings",
+        "status": "passed",
+        "duration_s": 0.025,
+        "message": ""
+      },
+      "current": null
+    }
+  ]
+}

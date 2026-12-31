@@ -1,0 +1,1 @@
+HTMLParser: 14 data rows, 1 header; scripts=0, external resource links=0. PASS. Not visual rendering.

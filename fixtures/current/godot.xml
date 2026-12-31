@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Synthetic generic JUnit exchange data, not a verified Godot native export. -->
+<testsuites tests="3" failures="0" errors="0" skipped="1"><testsuite name="Parkour" tests="3" failures="0" errors="0" skipped="1">
+<testcase classname="movement" name="landing" time="0.02"/>
+<testcase classname="movement" name="touch_jump"><skipped message="Synthetic: platform runner unavailable"/></testcase>
+<testcase classname="inventory" name="pickup" time="0.03"/>
+</testsuite></testsuites>
